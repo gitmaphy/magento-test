@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<menu xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <add id="Maphy_Exam::main"
+         title="Exam"
+         module="Maphy_Exam"
+         sortOrder="90"
+         parent="Magento_Backend::content"/>
+
+    <add id="Maphy_Exam::items"
+         title="Exam Items"
+         module="Maphy_Exam"
+         sortOrder="10"
+         parent="Maphy_Exam::main"
+         action="exam/item/index"
+         resource="Maphy_Exam::items"/>
+</menu>

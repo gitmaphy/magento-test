@@ -1,0 +1,736 @@
+[2025-09-20T18:11:12.240994+00:00] main.INFO: Source table payment_services_order_status_data_production_submitted_hash does not exist. Skipping data migration... [] []
+[2025-09-20T18:14:24.344826+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-20T18:14:27.320155+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-20T18:14:27.321541+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-20T18:14:27.328261+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:27.329474+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:27.333501+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:27.333839+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-20T18:14:27.334827+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:27.335226+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-20T18:14:27.336105+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-20T18:14:27.337354+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-20T18:14:27.348987+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-20T18:14:27.350055+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-20T18:14:27.705306+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-20T18:14:27.705439+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-20T18:14:27.706371+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-20T18:14:27.706780+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-20T18:14:27.707396+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-20T18:14:27.708829+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-20T18:14:27.722879+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-20T18:14:27.724435+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-20T18:14:27.743641+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:27.744519+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:27.788156+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-20T18:14:27.789698+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-20T18:14:27.809508+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-20T18:14:27.810623+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-20T18:14:27.842798+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:27.844060+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:28.021601+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-20T18:14:28.022129+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-20T18:14:28.330195+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-20T18:14:28.331147+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-20T18:14:44.561623+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/Magento_ReCaptchaUser/css/recaptcha.css is wrong. [] []
+[2025-09-20T18:14:44.562650+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/Magento_ReCaptchaUser/css/recaptcha.css is wrong. [] []
+[2025-09-20T18:14:44.587194+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/jquery/jstree/themes/default/style.css is wrong. [] []
+[2025-09-20T18:14:44.588220+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/jquery/jstree/themes/default/style.css is wrong. [] []
+[2025-09-20T18:14:44.594933+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-20T18:14:44.596079+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-20T18:14:44.600475+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/css/styles.css is wrong. [] []
+[2025-09-20T18:14:44.601644+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/css/styles.css is wrong. [] []
+[2025-09-20T18:14:44.611923+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ytheme-magento.css is wrong. [] []
+[2025-09-20T18:14:44.613499+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ytheme-magento.css is wrong. [] []
+[2025-09-20T18:14:44.691288+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ext-all.css is wrong. [] []
+[2025-09-20T18:14:44.692599+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ext-all.css is wrong. [] []
+[2025-09-20T18:14:44.820377+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:44.821086+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:44.907956+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:44.909183+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:44.909236+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/images/magento-logo.svg is wrong. [] []
+[2025-09-20T18:14:45.129304+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:45.130371+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T18:14:45.217313+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:45.218824+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T18:14:45.709183+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-20T18:14:45.710269+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-20T18:15:40.739909+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-20T18:15:40.742958+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-20T18:15:40.745048+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-20T18:21:08.395132+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-20T18:22:02.831253+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-20T19:08:18.539719+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:08:19.676841+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:09:52.674020+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 2
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:09:53.430889+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 2
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:12:04.835454+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 2
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:12:05.931871+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 2
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:20:35.644726+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:20:36.143196+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/adminhtml/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam" before="Magento_Backend"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:20:37.177645+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:20:37.686285+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:23:45.994572+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:23:47.006508+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:23:52.044481+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:23:52.639255+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:28:06.615015+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:28:07.436615+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:31:46.737926+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:31:47.530560+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:32:53.858637+00:00] main.INFO: Broken reference: the 'tracking' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.859928+00:00] main.INFO: Broken reference: the 'notification_area' element cannot be added as child to 'notifications', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.860230+00:00] main.INFO: Broken reference: the 'unread_system_messages' element cannot be added as child to 'notifications', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.860447+00:00] main.INFO: Broken reference: the 'notification_window' element cannot be added as child to 'notifications', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.860645+00:00] main.INFO: Broken reference: the 'notification.messages' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.860855+00:00] main.INFO: Broken reference: the 'global_notices' element cannot be added as child to 'global.notices', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.861050+00:00] main.INFO: Broken reference: the 'logo' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.861247+00:00] main.INFO: Broken reference: the 'global.search' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.861538+00:00] main.INFO: Broken reference: the 'user' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.861758+00:00] main.INFO: Broken reference: the 'menu' element cannot be added as child to 'page.menu', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.861950+00:00] main.INFO: Broken reference: the 'breadcrumbs' element cannot be added as child to 'page.breadcrumbs', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.862136+00:00] main.INFO: Broken reference: the 'formkey' element cannot be added as child to 'page.formkey', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.862321+00:00] main.INFO: Broken reference: the 'page.title' element cannot be added as child to 'main.top', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.862513+00:00] main.INFO: Broken reference: the 'messages' element cannot be added as child to 'page.messages', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.862706+00:00] main.INFO: Broken reference: the 'page.actions.toolbar' element cannot be added as child to 'page.main.actions', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.862902+00:00] main.INFO: Broken reference: the 'legal' element cannot be added as child to 'footer', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.863213+00:00] main.INFO: Broken reference: the 'header.inner.left' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.863427+00:00] main.INFO: Broken reference: the 'header.inner.right' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-20T19:32:53.863711+00:00] main.INFO: Broken reference: the 'user' tries to reorder itself towards '', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-20T19:32:53.863915+00:00] main.INFO: Broken reference: the 'notification.messages' tries to reorder itself towards 'user', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-20T19:32:53.864114+00:00] main.INFO: Broken reference: the 'logo' tries to reorder itself towards '', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-20T19:32:53.864308+00:00] main.INFO: Broken reference: the 'global.search' tries to reorder itself towards 'logo', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-20T19:32:53.864493+00:00] main.INFO: Broken reference: the 'page.actions.toolbar' tries to reorder itself towards '', but their parents are different: 'page.main.actions' and '' respectively. [] []
+[2025-09-20T19:32:53.864772+00:00] main.INFO: Broken reference: the 'header.inner.left' tries to reorder itself towards '', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-20T19:32:53.864996+00:00] main.INFO: Broken reference: the 'header.inner.right' tries to reorder itself towards 'header.inner.left', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-20T19:32:53.865213+00:00] main.INFO: Broken reference: the 'notification.messages' tries to reorder itself towards 'user', but their parents are different: 'header.inner.right' and '' respectively. [] []
+[2025-09-20T19:32:55.280383+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:32:55.447045+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ytheme-magento.css is wrong. [] []
+[2025-09-20T19:32:55.447632+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ext-all.css is wrong. [] []
+[2025-09-20T19:32:55.448389+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ytheme-magento.css is wrong. [] []
+[2025-09-20T19:32:55.449118+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/extjs/resources/css/ext-all.css is wrong. [] []
+[2025-09-20T19:32:55.454111+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-20T19:32:55.455505+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-20T19:32:55.756683+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/jquery/jstree/themes/default/style.css is wrong. [] []
+[2025-09-20T19:32:55.757617+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/jquery/jstree/themes/default/style.css is wrong. [] []
+[2025-09-20T19:32:55.826850+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/Magento_ReCaptchaUser/css/recaptcha.css is wrong. [] []
+[2025-09-20T19:32:55.827977+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/Magento_ReCaptchaUser/css/recaptcha.css is wrong. [] []
+[2025-09-20T19:32:55.829289+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/css/styles.css is wrong. [] []
+[2025-09-20T19:32:55.830267+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/css/styles.css is wrong. [] []
+[2025-09-20T19:32:56.055710+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T19:32:56.056744+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/requirejs/require.js is wrong. [] []
+[2025-09-20T19:32:56.094987+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/images/magento-logo.svg is wrong. [] []
+[2025-09-20T19:32:56.095961+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/images/magento-logo.svg is wrong. [] []
+[2025-09-20T19:32:56.122908+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T19:32:56.123974+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-20T19:32:56.350664+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:32:57.167289+00:00] main.ERROR: Requested path adminhtml/Magento/backend/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-20T19:32:57.168259+00:00] main.CRITICAL: Requested path adminhtml/Magento/backend/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-20T19:33:13.288208+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:33:13.845576+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:35:22.660123+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-20T19:35:22.663135+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-20T19:35:22.665177+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-20T19:37:53.136048+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:37:54.186214+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:39:13.164863+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:39:13.952128+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:46:22.193670+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:46:23.266387+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:51:00.453735+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-20T19:51:01.531025+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T16:36:41.120348+00:00] main.INFO: Broken reference: the 'catalog.compare.sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:36:41.121658+00:00] main.INFO: Broken reference: the 'sale.reorder.sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:36:41.122004+00:00] main.INFO: Broken reference: the 'wishlist_sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:36:41.122275+00:00] main.INFO: Broken reference: the 'paypal.partner.right.logo' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:36:41.122404+00:00] main.INFO: Broken reference: the 'bml.right.logo' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:36:41.122498+00:00] main.INFO: Broken reference: the 'sidebar.container.paylater' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:36:49.219377+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T16:36:53.363129+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-22T16:36:53.363774+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-22T16:36:53.363989+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-22T16:36:53.364569+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-22T16:36:53.365020+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-22T16:36:53.365585+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-22T16:36:53.375153+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T16:36:53.375761+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T16:36:53.377685+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T16:36:53.377999+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-22T16:36:53.378329+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T16:36:53.378615+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-22T16:36:53.612738+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-22T16:36:53.613207+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-22T16:36:53.632652+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-22T16:36:53.633208+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-22T16:36:53.698182+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-22T16:36:53.698826+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-22T16:36:53.704319+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-22T16:36:53.704873+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-22T16:36:53.717792+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-22T16:36:53.718300+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-22T16:36:53.727845+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-22T16:36:53.728346+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-22T16:36:53.813863+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-22T16:36:53.814333+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-22T16:36:54.137741+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-22T16:36:54.138326+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-22T16:36:57.602658+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T16:36:57.603171+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T16:36:57.621118+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-22T16:36:57.621673+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-22T16:36:57.636571+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-22T16:36:57.637024+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-22T16:36:57.637148+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-22T16:36:57.637600+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-22T16:36:57.637629+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T16:36:57.638096+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T16:36:57.639756+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-22T16:36:57.640808+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-22T16:36:57.800117+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-22T16:36:57.800489+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-22T16:36:57.800947+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-22T16:36:57.800974+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-22T16:36:57.821888+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-22T16:36:57.822397+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-22T16:36:57.831644+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-22T16:36:57.832110+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-22T16:36:57.837858+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-22T16:36:57.838377+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-22T16:36:57.852796+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-22T16:36:57.853279+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-22T16:36:57.976494+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-22T16:36:57.976949+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-22T16:37:28.110005+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-22T16:37:28.112672+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-22T16:37:28.114234+00:00] main.WARNING: Memory size allocated for the temporary table is more than 20% of innodb_buffer_pool_size. Please update innodb_buffer_pool_size or decrease batch size value (which decreases memory usages for the temporary table). Current batch size: 5000; Allocated memory size: 4000000 bytes; InnoDB buffer pool size: 16777216 bytes. [] []
+[2025-09-22T16:39:58.651814+00:00] main.INFO: Broken reference: the 'catalog.compare.sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:39:58.652463+00:00] main.INFO: Broken reference: the 'sale.reorder.sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:39:58.652683+00:00] main.INFO: Broken reference: the 'wishlist_sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:39:58.652806+00:00] main.INFO: Broken reference: the 'paypal.partner.right.logo' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:39:58.652900+00:00] main.INFO: Broken reference: the 'bml.right.logo' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:39:58.653034+00:00] main.INFO: Broken reference: the 'sidebar.container.paylater' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-22T16:39:58.790714+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T16:40:14.653505+00:00] main.INFO: Broken reference: the 'tracking' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654225+00:00] main.INFO: Broken reference: the 'notification_area' element cannot be added as child to 'notifications', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654349+00:00] main.INFO: Broken reference: the 'unread_system_messages' element cannot be added as child to 'notifications', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654442+00:00] main.INFO: Broken reference: the 'notification_window' element cannot be added as child to 'notifications', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654529+00:00] main.INFO: Broken reference: the 'notification.messages' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654617+00:00] main.INFO: Broken reference: the 'global_notices' element cannot be added as child to 'global.notices', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654703+00:00] main.INFO: Broken reference: the 'logo' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654787+00:00] main.INFO: Broken reference: the 'global.search' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654869+00:00] main.INFO: Broken reference: the 'user' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.654952+00:00] main.INFO: Broken reference: the 'menu' element cannot be added as child to 'page.menu', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655083+00:00] main.INFO: Broken reference: the 'breadcrumbs' element cannot be added as child to 'page.breadcrumbs', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655177+00:00] main.INFO: Broken reference: the 'formkey' element cannot be added as child to 'page.formkey', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655266+00:00] main.INFO: Broken reference: the 'page.title' element cannot be added as child to 'main.top', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655348+00:00] main.INFO: Broken reference: the 'messages' element cannot be added as child to 'page.messages', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655430+00:00] main.INFO: Broken reference: the 'page.actions.toolbar' element cannot be added as child to 'page.main.actions', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655512+00:00] main.INFO: Broken reference: the 'legal' element cannot be added as child to 'footer', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655644+00:00] main.INFO: Broken reference: the 'header.inner.left' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655739+00:00] main.INFO: Broken reference: the 'header.inner.right' element cannot be added as child to 'header', because the latter doesn't exist [] []
+[2025-09-22T16:40:14.655870+00:00] main.INFO: Broken reference: the 'user' tries to reorder itself towards '', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-22T16:40:14.656110+00:00] main.INFO: Broken reference: the 'notification.messages' tries to reorder itself towards 'user', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-22T16:40:14.656208+00:00] main.INFO: Broken reference: the 'logo' tries to reorder itself towards '', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-22T16:40:14.656300+00:00] main.INFO: Broken reference: the 'global.search' tries to reorder itself towards 'logo', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-22T16:40:14.656508+00:00] main.INFO: Broken reference: the 'page.actions.toolbar' tries to reorder itself towards '', but their parents are different: 'page.main.actions' and '' respectively. [] []
+[2025-09-22T16:40:14.656663+00:00] main.INFO: Broken reference: the 'header.inner.left' tries to reorder itself towards '', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-22T16:40:14.656773+00:00] main.INFO: Broken reference: the 'header.inner.right' tries to reorder itself towards 'header.inner.left', but their parents are different: 'header' and '' respectively. [] []
+[2025-09-22T16:40:14.656871+00:00] main.INFO: Broken reference: the 'notification.messages' tries to reorder itself towards 'user', but their parents are different: 'header.inner.right' and '' respectively. [] []
+[2025-09-22T16:40:26.904000+00:00] main.INFO: Broken reference: the 'notification.messages' tries to reorder itself towards 'user', but their parents are different: 'header.inner.right' and 'header' respectively. [] []
+[2025-09-22T16:40:35.671144+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T17:52:48.558031+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Powermove_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T17:52:49.588389+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Powermove_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T17:53:28.681119+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Powermove_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T17:53:29.435193+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Powermove_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T17:57:19.576225+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T17:57:20.524942+00:00] main.ERROR: The XML in file "D:/xampp/htdocs/magento247/app/code/Maphy/Exam/etc/frontend/routes.xml" is invalid:
+Element 'routes': No matching global declaration available for the validation root.
+Line: 3
+The xml was: 
+0:<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/routes.xsd">
+    <route id="exam" frontName="exam">
+        <module name="Maphy_Exam"/>
+    </route>
+</routes>
+
+
+Verify the XML and try again. [] []
+[2025-09-22T18:02:15.258346+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T18:02:16.847128+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-22T18:02:16.847941+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-m.css is wrong. [] []
+[2025-09-22T18:02:16.848296+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-22T18:02:16.848921+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/calendar.css is wrong. [] []
+[2025-09-22T18:02:16.965677+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T18:02:16.966922+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T18:02:16.973764+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T18:02:16.974888+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T18:02:16.976353+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-22T18:02:16.977297+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/styles-l.css is wrong. [] []
+[2025-09-22T18:02:16.981745+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-22T18:02:16.982979+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/jquery/uppy/dist/uppy-custom.css is wrong. [] []
+[2025-09-22T18:02:17.076449+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-22T18:02:17.077140+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/regular/opensans-400.woff2 is wrong. [] []
+[2025-09-22T18:02:17.110567+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-22T18:02:17.111139+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/light/opensans-300.woff2 is wrong. [] []
+[2025-09-22T18:02:17.275643+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-22T18:02:17.276623+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/css/print.css is wrong. [] []
+[2025-09-22T18:02:17.311654+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-22T18:02:17.312160+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/semibold/opensans-600.woff2 is wrong. [] []
+[2025-09-22T18:02:17.326931+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-22T18:02:17.327493+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/images/logo.svg is wrong. [] []
+[2025-09-22T18:02:17.328349+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-22T18:02:17.329008+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/Luma-Icons.woff2 is wrong. [] []
+[2025-09-22T18:02:17.335321+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-22T18:02:17.336041+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/fonts/opensans/bold/opensans-700.woff2 is wrong. [] []
+[2025-09-22T18:02:17.362815+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T18:02:17.363530+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/requirejs/require.js is wrong. [] []
+[2025-09-22T18:02:17.379564+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T18:02:17.380377+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/mage/requirejs/mixins.js is wrong. [] []
+[2025-09-22T18:02:17.736334+00:00] main.ERROR: Requested path frontend/Magento/luma/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-22T18:02:17.736918+00:00] main.CRITICAL: Requested path frontend/Magento/luma/en_US/Magento_Theme/favicon.ico is wrong. [] []
+[2025-09-22T18:03:44.432319+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T18:04:12.555003+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T18:04:38.523770+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T18:04:50.722434+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
+[2025-09-22T18:10:41.424324+00:00] main.ERROR: Warning: file_put_contents(D:/xampp/htdocs/magento247/generated/metadata/primary|global|plugin-list.php): Failed to open stream: No such file or directory in D:\xampp\htdocs\magento247\vendor\magento\framework\Interception\PluginListGenerator.php on line 411
+#0 [internal function]: Magento\Framework\App\ErrorHandler->handler(2, 'file_put_conten...', 'D:\\xampp\\htdocs...', 411)
+#1 D:\xampp\htdocs\magento247\vendor\magento\framework\Interception\PluginListGenerator.php(411): file_put_contents('D:/xampp/htdocs...', '<?php return ar...')
+#2 D:\xampp\htdocs\magento247\vendor\magento\framework\Interception\PluginListGenerator.php(180): Magento\Framework\Interception\PluginListGenerator->writeConfig('primary|global|...', Array)
+#3 D:\xampp\htdocs\magento247\setup\src\Magento\Setup\Module\Di\App\Task\Operation\PluginListGenerator.php(53): Magento\Framework\Interception\PluginListGenerator->write(Array)
+#4 D:\xampp\htdocs\magento247\setup\src\Magento\Setup\Module\Di\App\Task\Manager.php(56): Magento\Setup\Module\Di\App\Task\Operation\PluginListGenerator->doOperation()
+#5 D:\xampp\htdocs\magento247\setup\src\Magento\Setup\Console\Command\DiCompileCommand.php(209): Magento\Setup\Module\Di\App\Task\Manager->process(Object(Closure), Object(Closure))
+#6 D:\xampp\htdocs\magento247\vendor\symfony\console\Command\Command.php(326): Magento\Setup\Console\Command\DiCompileCommand->execute(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#7 D:\xampp\htdocs\magento247\vendor\symfony\console\Application.php(1078): Symfony\Component\Console\Command\Command->run(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#8 D:\xampp\htdocs\magento247\vendor\symfony\console\Application.php(324): Symfony\Component\Console\Application->doRunCommand(Object(Magento\Setup\Console\Command\DiCompileCommand), Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#9 D:\xampp\htdocs\magento247\vendor\magento\framework\Console\Cli.php(118): Symfony\Component\Console\Application->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#10 D:\xampp\htdocs\magento247\vendor\symfony\console\Application.php(175): Magento\Framework\Console\Cli->doRun(Object(Symfony\Component\Console\Input\ArgvInput), Object(Symfony\Component\Console\Output\ConsoleOutput))
+#11 D:\xampp\htdocs\magento247\bin\magento(23): Symfony\Component\Console\Application->run()
+#12 {main} [] []
+[2025-09-27T15:32:51.484294+00:00] main.INFO: Broken reference: the 'catalog.compare.sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-27T15:32:51.507103+00:00] main.INFO: Broken reference: the 'sale.reorder.sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-27T15:32:51.507547+00:00] main.INFO: Broken reference: the 'wishlist_sidebar' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-27T15:32:51.507754+00:00] main.INFO: Broken reference: the 'paypal.partner.right.logo' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-27T15:32:51.507910+00:00] main.INFO: Broken reference: the 'bml.right.logo' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-27T15:32:51.508056+00:00] main.INFO: Broken reference: the 'sidebar.container.paylater' element cannot be added as child to 'sidebar.additional', because the latter doesn't exist [] []
+[2025-09-27T15:41:35.635251+00:00] main.ERROR: Braintree\Configuration::merchantId needs to be set (or accessToken needs to be passed to Braintree\Gateway). [] []
